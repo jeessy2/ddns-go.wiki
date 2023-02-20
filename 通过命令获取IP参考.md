@@ -7,5 +7,5 @@
 - `ip -4 addr show eth1`
 
 ## 获取其它设备IPv6地址
-需要支持EUI-64（IPv6后半部分包含fffe）
+需要支持EUI-64（IPv6后半部分包含ff:fe）
 - `ip -6 route | awk '{print $1}' | awk '/2409:?/' | awk -F::/ '{print $1 "any suffix of other mac"}'`

@@ -20,7 +20,7 @@
 
 ### 支持 DynV6 吗？
 > 1. DNS服务商选择Callback
-> 2. URL中输入`https://dynv6.com/api/update?zone=#{domain}&token=<your_token>&ipv4=#{ip}`
+> 2. URL中输入`https://dynv6.com/api/update?zone=#{domain}&token=YOUR_TOKEN&ipv4=#{ip}`
 > 3. 在下方`IPv4` `Domains`中输入你的域名
 
 ### 保存时提示 `出于安全考虑，若通过公网访问，仅允许在服务启动的 10 分钟内完成首次配置文件的保存。`

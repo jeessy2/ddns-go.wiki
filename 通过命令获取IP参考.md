@@ -5,7 +5,7 @@ Windows使用 powershell 脚本、其它使用 bash 脚本
 `ip -6 addr show eth1`
 
 # 获取局域网中的其它设备IPv6地址
-其它设备的Mac地址需要支持EUI-64（IPv6后半部分包含ff:fe）
+其它设备需要支持EUI-64（IPv6后半部分包含ff:fe）
 
 - Linux
 ```

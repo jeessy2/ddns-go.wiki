@@ -28,7 +28,7 @@
 > 2. URL中输入`https://dynv6.com/api/update?zone=#{domain}&token=YOUR_TOKEN&ipv4=#{ip}`
 > 3. 在下方`IPv4` `Domains`中输入你的域名
 
-### 保存时提示 `出于安全考虑，若通过公网访问，仅允许在服务启动的 1 分钟内完成首次配置`
+### 保存时提示 `出于安全考虑，若通过公网访问，仅允许在服务启动的 5 分钟内完成首次配置`
 > 请保持页面不动，重启ddns-go后再次保存 或者 通过访问内网IP进行保存
 
 ### 使用 Android 运行时报错 `[::1]:53: read: connection refused`
@@ -37,4 +37,4 @@
 ```
 nameserver 114.114.114.114
 ```
-> 或参考 https://github.com/jeessy2/ddns-go/pull/590 自行编译。
+> 或添加启动参数-dns 114.114.114.114。

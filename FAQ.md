@@ -32,9 +32,4 @@
 > 请保持页面不动，重启ddns-go后再次保存 或者 通过访问内网IP进行保存
 
 ### 使用 Android 运行时报错 `[::1]:53: read: connection refused`
-> 因为 Android 不是标准的 Linux 系统，没有 `/etc/resolv.conf` 文件。而 Go 标准库 net 是通过解析 `/etc/resolv.conf` 文件获取 DNS 服务器地址的。由于无法获取，会使用默认值 127.0.0.1:53，而本地又没有开启 DNS 服务所以就报错了。请自行创建 `/etc/resolv.conf` 文件（需要 root），文件内容：
-
-```
-nameserver 114.114.114.114
-```
-> 或添加启动参数`-dns 114.114.114.114`
+> 添加启动参数`./ddns-go -s install -dns 114.114.114.114`
